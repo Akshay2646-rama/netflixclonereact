@@ -1,0 +1,101 @@
+.popular-route-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #131313;
+}
+
+.popular-content-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding-top: 10vh;
+    /* space for absolute header */
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.popular-loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+}
+
+.popular-failure-view-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+}
+
+.popular-failure-image {
+    width: 250px;
+    margin-bottom: 16px;
+}
+
+.popular-failure-text {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.popular-try-again-button {
+    background-color: #e50914;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.popular-movies-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 0;
+    list-style-type: none;
+    margin-top: 32px;
+}
+
+.popular-movie-item {
+    margin: 8px;
+    width: 150px;
+}
+
+.popular-movie-image {
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.popular-movie-image:hover {
+    transform: scale(1.05);
+}
+
+@media screen and (min-width: 768px) {
+    .popular-movie-item {
+        width: 200px;
+        margin: 12px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .popular-movies-list {
+        justify-content: flex-start;
+    }
+
+    .popular-movie-item {
+        width: calc(25% - 24px);
+        /* 4 items per row */
+    }
+}

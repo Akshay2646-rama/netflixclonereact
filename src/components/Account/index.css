@@ -1,0 +1,152 @@
+.account-route-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #131313;
+}
+
+.account-content-container {
+    display: flex;
+    flex-direction: column;
+    padding-top: 15vh;
+    padding-left: 5%;
+    padding-right: 5%;
+    max-width: 800px;
+    align-self: center;
+    width: 90%;
+    flex-grow: 1;
+}
+
+.account-heading {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-heading {
+        font-size: 40px;
+    }
+}
+
+.account-hr-line {
+    border: 1px solid #333333;
+    width: 100%;
+}
+
+.account-details-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-details-container {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+.account-label {
+    color: #94a3b8;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    width: 150px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-label {
+        margin-bottom: 0px;
+        width: 200px;
+    }
+}
+
+.account-info {
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+    .account-info {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.account-username {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-right: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-username {
+        margin-bottom: 0px;
+    }
+}
+
+.account-password {
+    color: #94a3b8;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-password {
+        margin-bottom: 0px;
+    }
+}
+
+.account-plan {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-right: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .account-plan {
+        margin-bottom: 0px;
+    }
+}
+
+.account-quality {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.logout-button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.logout-button {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 8px 24px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    outline: none;
+}

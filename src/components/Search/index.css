@@ -1,0 +1,122 @@
+.search-route-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #131313;
+}
+
+.search-content-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding-top: 10vh;
+    /* space for absolute header */
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.search-loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+}
+
+.search-failure-view-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+}
+
+.search-failure-image {
+    width: 250px;
+    margin-bottom: 16px;
+}
+
+.search-failure-text {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.search-try-again-button {
+    background-color: #e50914;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.search-no-results-view-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+}
+
+.search-no-results-image {
+    width: 250px;
+    margin-bottom: 24px;
+}
+
+.search-no-results-text {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.search-movies-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 0;
+    list-style-type: none;
+    margin-top: 32px;
+}
+
+.search-movie-item {
+    margin: 8px;
+    width: 150px;
+}
+
+.search-movie-image {
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.search-movie-image:hover {
+    transform: scale(1.05);
+}
+
+@media screen and (min-width: 768px) {
+    .search-movie-item {
+        width: 200px;
+        margin: 12px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .search-movies-list {
+        justify-content: flex-start;
+    }
+
+    .search-movie-item {
+        width: calc(25% - 24px);
+        /* 4 items per row */
+    }
+}

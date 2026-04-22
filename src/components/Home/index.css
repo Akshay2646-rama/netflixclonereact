@@ -1,0 +1,149 @@
+.home-route-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #131313;
+    min-height: 100vh;
+}
+
+.home-header-poster-container {
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+    min-height: 70vh;
+    position: relative;
+}
+
+.random-movie-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 5%;
+    padding-bottom: 50px;
+    height: 100%;
+    flex-grow: 1;
+    background-image: linear-gradient(to bottom,
+            rgba(19, 19, 19, 0) 0%,
+            rgba(19, 19, 19, 0.8) 100%);
+}
+
+.random-movie-title {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+@media screen and (min-width: 768px) {
+    .random-movie-title {
+        font-size: 48px;
+        margin-bottom: 24px;
+    }
+}
+
+.random-movie-overview {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 600px;
+    margin-bottom: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .random-movie-overview {
+        font-size: 20px;
+        margin-bottom: 32px;
+    }
+}
+
+.play-button {
+    background-color: #ffffff;
+    color: #131313;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    width: 100px;
+}
+
+@media screen and (min-width: 768px) {
+    .play-button {
+        font-size: 16px;
+        padding: 12px 32px;
+        width: 120px;
+    }
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.list-heading {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 16px;
+    margin-top: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .list-heading {
+        font-size: 24px;
+        margin-bottom: 24px;
+        margin-top: 32px;
+    }
+}
+
+.loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 100%;
+}
+
+.failure-view-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 100%;
+}
+
+.failure-image {
+    width: 250px;
+    margin-bottom: 16px;
+}
+
+.failure-text {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.try-again-button {
+    background-color: #e50914;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}

@@ -1,0 +1,35 @@
+.slider-container {
+    width: 100%;
+}
+
+.movie-slide {
+    padding: 0 8px;
+    /* spacing between slides */
+}
+
+.movie-poster {
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.movie-poster:hover {
+    transform: scale(1.05);
+}
+
+/* Customizing slick arrows */
+.slick-prev:before,
+.slick-next:before {
+    color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+    .movie-slide {
+        padding: 0 4px;
+    }
+
+    .movie-poster {
+        border-radius: 4px;
+    }
+}

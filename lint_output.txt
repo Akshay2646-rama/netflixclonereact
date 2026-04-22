@@ -1,0 +1,41 @@
+﻿
+> project1@0.0.0 lint
+> eslint .
+
+
+C:\React project\Project1\src\components\Login\index.jsx
+  60:18  error  'error' is defined but never used  no-unused-vars
+
+C:\React project\Project1\src\components\Search\index.jsx
+  26:13  error    Error: Cannot access variable before it is declared
+
+`getSearchResults` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  24 |     useEffect(() => {
+  25 |         if (searchInput !== '') {
+> 26 |             getSearchResults()
+     |             ^^^^^^^^^^^^^^^^ `getSearchResults` accessed before it is declared
+  27 |         }
+  28 |     }, [searchInput])
+  29 |
+
+  28 |     }, [searchInput])
+  29 |
+> 30 |     const getSearchResults = async () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 31 |         setApiStatus(apiStatusConstants.inProgress)
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 32 |         const jwtToken = Cookies.get('jwt_token')
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 53 |         }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 54 |     }
+     | ^^^^^^ `getSearchResults` is declared here
+  55 |
+  56 |     const renderFailureView = () => (
+  57 |         <div className="search-failure-view-container">  react-hooks/immutability
+  28:8   warning  React Hook useEffect has a missing dependency: 'getSearchResults'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            react-hooks/exhaustive-deps
+
+Γ£û 3 problems (2 errors, 1 warning)
+
